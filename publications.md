@@ -21,7 +21,7 @@ S. Kim, D. -E. Kim (co-first author), and J. P. Choi (corresponding author), "Se
 
 
 
-W. Cha, K. Kim (co-first author), S. Kim, J. Choi and J. P. Choi (cp-corresponding author), "Demand-Aware Cooperative Transmission Design for Energy-Efficient LEO Satellite Networks," IEEE Transactions on Wireless Communications, vol. 25, pp. 22588-22604, 2026.
+W. Cha, K. Kim (co-first author), S. Kim, J. Choi and J. P. Choi (co-corresponding author), "Demand-Aware Cooperative Transmission Design for Energy-Efficient LEO Satellite Networks," IEEE Transactions on Wireless Communications, vol. 25, pp. 22588-22604, 2026.
 
 
 
