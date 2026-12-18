@@ -4,25 +4,25 @@ title: acai at KAIST
 subtitle: 
 ---
 
-### Satellite Communications
+### Satellite Communication Networks
 
-- 5G/6G satellite-terrestrial integrated networks 
+- 5G/6G Non-Terrestrial Networks (NTNs)
 
-- On-board processing (OBP) systems and algorithms 
+- Virtualized, Open, and Intelligent Satellite Mega-Constellations
 
 
 ### Wireless Communications
 
-- Co-existence of multi-protocol radio systems 
+- Artificial Intelligence–Radio Access Network (AI-RAN) 
 
-- Physical layer security
+- Physical Layer Security
 
 
-### Applications of machine learning and deep learning 
+### Space Computing and Artificial Intelligence
 
-- Image segmentation of satellite/aerial data
+- Satellite and Aerial Image Segmentation
 
-- Multi-sensory data processing
+- Orbital Computing and Data Centers
 
 
 ![image](/assets/img/research.png)
