@@ -10,9 +10,6 @@ subtitle:
 4/2026-12/2033,   Korea Evaluation Institute of Industrial Technology (KEIT), "Living 3D Space: The Autonomous Spatial Intelligence Infrastructure for Real-Time Cities," co-PI.
 
 
-11/2025-10/2026,  Korea Aerospace Research Institute (KARI), "Study on the Intelligent Routing Technology of Mega Satellite Networks," PI. 
-
-
 9/2025-8/2028,    National Research Foundation (NRF) of Korea, "Virtualized, Open, and Intelligent 6G Software-defined Satellite Networks," PI.
 
 
